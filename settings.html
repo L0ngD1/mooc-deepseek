@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MOOC 答案窗设置</title><link rel="stylesheet" href="settings.css"><script src="settings.js" defer></script></head>
+<body><main>
+  <h1>MOOC 答案窗</h1>
+  <form id="settings">
+    <label for="key">DeepSeek API Key</label>
+    <input id="key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-…">
+    <label for="model">模型</label>
+    <select id="model"><option value="deepseek-flash">DeepSeek Flash</option><option value="deepseek-v4-pro">DeepSeek V4 Pro</option></select>
+    <label class="check"><input id="enabled" type="checkbox" checked> 打开测验时自动显示答案</label>
+    <div class="actions"><button type="submit">保存</button><button type="button" id="test">测试连接</button><button type="button" id="remove">清除 Key</button></div>
+    <p id="status" role="status"></p>
+  </form>
+  <p class="note">Key 保存在当前浏览器的扩展存储里。开启自动显示后，题干和选项会发送给 DeepSeek，答题请求可能产生费用。</p>
+</main></body></html>
